@@ -1,0 +1,32 @@
+📘 SQL QUICK NOTES
+========================================
+
+🔍 1. WHERE
+   Filters rows by a condition.
+   ➜ SELECT * FROM student WHERE marks > 80;
+
+⚙️ 2. OPERATORS
+   • Compare : =, >, <, >=, <=, <>
+   • Logic   : AND, OR, NOT
+   • Special : BETWEEN (range), IN (list), LIKE (pattern)
+
+📊 3. AGGREGATE FUNCTIONS
+   • COUNT() : Total rows
+   • SUM()   : Total value
+   • AVG()   : Average
+   • MAX()   : Highest
+   • MIN()   : Lowest
+
+📦 4. GROUP BY
+   Groups rows with the same value.
+   ➜ SELECT deptno, AVG(salary) FROM employee GROUP BY deptno;
+
+🎯 5. HAVING
+   Filters groups after GROUP BY.
+   ➜ SELECT deptno, AVG(salary) FROM employee GROUP BY deptno HAVING AVG(salary) > 20000;
+
+⚡ KEY RULE
+   • WHERE  ➜ Filters rows
+   • HAVING ➜ Filters groups
+
+========================================

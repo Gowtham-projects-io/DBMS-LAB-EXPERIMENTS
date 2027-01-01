@@ -1,0 +1,37 @@
+╔══════════════════════════════════════════════════════════════╗
+║        🔗 SQL NOTES: FOREIGN KEY & REFERENTIAL INTEGRITY     ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+🔑 1. WHAT IS A FOREIGN KEY?
+────────────────────────────────────────────────────────────────
+A Foreign Key is a column in one table that refers to the
+Primary Key of another table. It is used to connect two tables.
+
+
+🗂️ 2. TYPES OF TABLES
+────────────────────────────────────────────────────────────────
+  • Parent Table ➜ Contains the Primary Key.
+  • Child Table  ➜ Contains the Foreign Key.
+
+
+🛡️ 3. WHAT IS REFERENTIAL INTEGRITY?
+────────────────────────────────────────────────────────────────
+Ensures that a Foreign Key value in the child table matches an
+existing Primary Key value in the parent table.
+
+  📌 Example:
+     • Persons table ➜ Parent table  (Persons.ID = PRIMARY KEY)
+     • Orders table  ➜ Child table   (Orders.id  = FOREIGN KEY)
+
+  ┌────────────────────────┐         ┌────────────────────────┐
+  │ Persons (Parent Table) │         │ Orders (Child Table)   │
+  ├────────────────────────┤         ├────────────────────────┤
+  │ 🔑 ID  (PRIMARY KEY)   │◀────────│ 🔗 id  (FOREIGN KEY)   │
+  └────────────────────────┘         └────────────────────────┘
+
+  ⚠️ Note:
+     A child record cannot refer to a person who does not exist
+     in the parent table.
+
+════════════════════════════════════════════════════════════════
