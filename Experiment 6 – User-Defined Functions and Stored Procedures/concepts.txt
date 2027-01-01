@@ -1,0 +1,39 @@
+╔══════════════════════════════════════════════════════════════╗
+║         ⚙️ SQL NOTES: FUNCTIONS & STORED PROCEDURES          ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+🛠️ 1. WHAT IS A USER-DEFINED FUNCTION (UDF)?
+────────────────────────────────────────────────────────────────
+A User-Defined Function (UDF) is a function created by the user
+to perform a particular task. It always returns a value.
+
+  💻 Syntax:
+     CREATE FUNCTION function_name()
+     RETURNS datatype
+     BEGIN
+         RETURN value;
+     END;
+
+
+📦 2. WHAT IS A STORED PROCEDURE?
+────────────────────────────────────────────────────────────────
+A Stored Procedure is a group of SQL statements stored in the
+database and executed whenever required.
+
+  💻 Syntax:
+     CREATE PROCEDURE procedure_name()
+     BEGIN
+         SQL statements;
+     END;
+
+
+⚡ 3. DIFFERENCE: FUNCTION vs PROCEDURE
+────────────────────────────────────────────────────────────────
+  Function                  │ Procedure
+  ──────────────────────────┼──────────────────────────────────
+  Returns a value           │ Does not have to return a value
+  Can be used in SELECT     │ Called using CALL
+  Uses RETURN               │ Can use OUT parameters
+
+════════════════════════════════════════════════════════════════

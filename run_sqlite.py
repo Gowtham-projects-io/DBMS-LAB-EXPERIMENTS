@@ -120,13 +120,18 @@ def main() -> int:
     )
     args = parser.parse_args()
 
-    sql_path = Path(args.sql_file)
-    if not sql_path.is_file():
+    raw_path = args.sql_file
+    sql_path = Path(raw_path)
+    read_path = sql_path
+    if not read_path.is_file() and sys.platform == "win32" and not raw_path.startswith("\\\\?\\"):
+        abs_path = str(sql_path.resolve())
+        read_path = Path("\\\\?\\" + abs_path)
+    if not read_path.is_file():
         print(f"File not found: {sql_path}", file=sys.stderr)
         return 1
 
     print(f"Running {sql_path} on SQLite ({args.db})\n")
-    sql_text = sql_path.read_text(encoding="utf-8")
+    sql_text = read_path.read_text(encoding="utf-8")
 
     with sqlite3.connect(args.db) as conn:
         conn.execute("PRAGMA foreign_keys = ON;")

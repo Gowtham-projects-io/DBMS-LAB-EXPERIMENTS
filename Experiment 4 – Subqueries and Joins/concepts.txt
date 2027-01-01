@@ -1,0 +1,44 @@
+╔══════════════════════════════════════════════════════════════╗
+║              🧩 SQL NOTES: SUBQUERIES & JOINS                ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+🔍 1. WHAT IS A SUBQUERY?
+────────────────────────────────────────────────────────────────
+A subquery is a query written inside another SQL query.
+The inner query executes first to provide a value or result
+to the outer query.
+
+  💻 Example:
+     SELECT name
+     FROM student
+     WHERE marks > (
+         SELECT AVG(marks) FROM student
+     );
+
+  👉 Displays students whose marks are above the average.
+
+
+📂 2. TYPES OF SUBQUERIES
+────────────────────────────────────────────────────────────────
+  • Single-row subquery   ➜ Returns one row.
+  • Multiple-row subquery ➜ Returns multiple rows.
+  • Nested subquery       ➜ Contains a query inside another query.
+
+
+🔗 3. WHAT IS A JOIN?
+────────────────────────────────────────────────────────────────
+A JOIN is used to combine records from two or more tables
+using a related column.
+
+
+📊 4. TYPES OF JOINS
+────────────────────────────────────────────────────────────────
+  Join Type   │ Purpose
+  ────────────┼─────────────────────────────────────────────────
+  INNER JOIN  │ Returns matching records
+  LEFT JOIN   │ Returns all left-table & matching right records
+  RIGHT JOIN  │ Returns all right-table & matching left records
+  CROSS JOIN  │ Returns every possible combination
+
+════════════════════════════════════════════════════════════════

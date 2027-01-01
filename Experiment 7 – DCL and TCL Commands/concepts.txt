@@ -1,0 +1,34 @@
+╔══════════════════════════════════════════════════════════════╗
+║           🔐 SQL NOTES: DCL, TCL & TRANSACTIONS              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+🛡️ 1. DCL (DATA CONTROL LANGUAGE)
+────────────────────────────────────────────────────────────────
+DCL controls user permissions and database access.
+
+  • GRANT  ➜ Gives permission to a user.
+  • REVOKE ➜ Removes permission from a user.
+
+  💻 Example:
+     GRANT SELECT ON college.student
+     TO 'user1'@'localhost';
+
+
+🔄 2. TCL (TRANSACTION CONTROL LANGUAGE)
+────────────────────────────────────────────────────────────────
+TCL manages transactions in a database.
+
+  Command    │ Purpose
+  ───────────┼──────────────────────────────────────
+  COMMIT     │ Permanently saves changes
+  ROLLBACK   │ Cancels uncommitted changes
+  SAVEPOINT  │ Creates a point to roll back to
+
+
+💳 3. WHAT IS A TRANSACTION?
+────────────────────────────────────────────────────────────────
+A transaction is a group of database operations treated as
+one logical unit.
+
+════════════════════════════════════════════════════════════════

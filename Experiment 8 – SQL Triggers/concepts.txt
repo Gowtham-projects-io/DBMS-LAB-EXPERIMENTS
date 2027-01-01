@@ -1,0 +1,40 @@
+╔══════════════════════════════════════════════════════════════╗
+║                    ⚡ SQL NOTES: TRIGGERS                    ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+⚡ 1. WHAT IS A TRIGGER?
+────────────────────────────────────────────────────────────────
+A Trigger is a stored program that automatically executes when
+an INSERT, UPDATE, or DELETE operation occurs on a table.
+
+
+📂 2. TYPES OF TRIGGERS
+────────────────────────────────────────────────────────────────
+
+⏱️ Based on Execution Time:
+   • BEFORE Trigger ➜ Executes before the operation.
+   • AFTER Trigger  ➜ Executes after the operation.
+
+🎯 Based on Events:
+   • INSERT Trigger
+   • UPDATE Trigger
+   • DELETE Trigger
+
+
+🔑 3. IMPORTANT KEYWORDS
+────────────────────────────────────────────────────────────────
+  • OLD ➜ Accesses the previous row values.
+  • NEW ➜ Accesses the new row values.
+
+
+💻 4. TRIGGER SYNTAX
+────────────────────────────────────────────────────────────────
+  CREATE TRIGGER trigger_name
+  BEFORE INSERT ON table_name
+  FOR EACH ROW
+  BEGIN
+      SQL statements;
+  END;
+
+════════════════════════════════════════════════════════════════

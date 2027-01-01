@@ -1,0 +1,44 @@
+╔══════════════════════════════════════════════════════════════╗
+║                     🔗 SQL NOTES: JOINS                      ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+🔗 1. WHAT IS A JOIN?
+────────────────────────────────────────────────────────────────
+A JOIN combines records from two or more tables using a
+related column.
+
+
+📂 2. TYPES OF JOIN
+────────────────────────────────────────────────────────────────
+
+🌿 A. NATURAL JOIN
+   • Automatically joins tables using columns with the same name.
+   • Duplicate matching columns appear only once.
+
+   💻 Example:
+      SELECT * FROM employee
+      NATURAL JOIN dept;
+
+
+⚖️ B. EQUI JOIN
+   • Joins tables using the equality (=) operator.
+   • Uses the ON or WHERE condition.
+
+   💻 Example:
+      SELECT *
+      FROM employee e
+      JOIN dept d
+      ON e.dno = d.dno;
+
+
+🌐 C. OUTER JOIN
+   Displays both matching and non-matching records.
+
+   Type              │ Purpose
+   ──────────────────┼──────────────────────────────
+   LEFT OUTER JOIN   │ All records from left table
+   RIGHT OUTER JOIN  │ All records from right table
+   FULL OUTER JOIN   │ All records from both tables
+
+════════════════════════════════════════════════════════════════
