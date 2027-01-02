@@ -10,6 +10,7 @@
 | Experiment 6 – User-Defined Functions and Stored Procedures | [exp6.sql](Experiment%206%20%E2%80%93%20User-Defined%20Functions%20and%20Stored%20Procedures/exp6.sql) | [concepts.txt](Experiment%206%20%E2%80%93%20User-Defined%20Functions%20and%20Stored%20Procedures/concepts.txt) | MySQL only |
 | Experiment 7 – DCL and TCL Commands | [exp7.sql](Experiment%207%20%E2%80%93%20DCL%20and%20TCL%20Commands/exp7.sql) | [concepts.txt](Experiment%207%20%E2%80%93%20DCL%20and%20TCL%20Commands/concepts.txt) | MySQL only |
 | Experiment 8 – SQL Triggers | [exp8.sql](Experiment%208%20%E2%80%93%20SQL%20Triggers/exp8.sql) / [exp8_sqlite.sql](Experiment%208%20%E2%80%93%20SQL%20Triggers/exp8_sqlite.sql) | [concepts.txt](Experiment%208%20%E2%80%93%20SQL%20Triggers/concepts.txt) | MySQL (`exp8.sql`) / SQLite (`exp8_sqlite.sql`) |
+| Experiment 9 – Views and Indexes | [exp9.sql](Experiment%209%20%E2%80%93%20Views%20and%20Indexes/exp9.sql) | [concepts.txt](Experiment%209%20%E2%80%93%20Views%20and%20Indexes/concepts.txt) | MySQL only (`SHOW INDEX` / `DROP INDEX ... ON`) |
 
 ## Running the scripts
 
@@ -19,4 +20,4 @@ For SQLite-compatible scripts (Experiments 1–5 and `exp8_sqlite.sql`), run loc
 python run_sqlite.py "Experiment 8 – SQL Triggers\exp8_sqlite.sql"
 ```
 
-Experiments 6–8 (`exp6.sql`, `exp7.sql`, `exp8.sql`) use MySQL-specific syntax (`DELIMITER`, `CREATE FUNCTION`, `CREATE PROCEDURE`, `CREATE USER`/`GRANT`/`REVOKE`, procedural `IF`/`ELSEIF` triggers) and require MySQL 8.0.
+Experiments 6–9 (`exp6.sql`–`exp9.sql`) use MySQL-specific syntax (`DELIMITER`, `CREATE FUNCTION`, `CREATE PROCEDURE`, `CREATE USER`/`GRANT`/`REVOKE`, procedural `IF`/`ELSEIF` triggers, `SHOW INDEX` / `DROP INDEX ... ON`) and require MySQL 8.0.

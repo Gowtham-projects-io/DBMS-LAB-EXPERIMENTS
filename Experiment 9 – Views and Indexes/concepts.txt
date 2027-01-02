@@ -1,0 +1,31 @@
+╔══════════════════════════════════════════════════════════════╗
+║         👁️ SQL NOTES: VIEWS & INDEXES (EXPERIMENT 9)         ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+🪟 1. VIEW
+────────────────────────────────────────────────────────────────
+A virtual table created using an SQL query.
+
+  ✨ Advantages:
+     • Simplifies queries.
+     • Provides selected data.
+     • Helps restrict access to certain columns.
+
+
+⚡ 2. INDEX
+────────────────────────────────────────────────────────────────
+A database object used to speed up searching and retrieval.
+
+  📂 Types:
+     • Single-column Index
+     • Composite Index
+     • Unique Index
+
+
+🔒 3. WITH CHECK OPTION
+────────────────────────────────────────────────────────────────
+Prevents changes through a view that would make a row no longer
+satisfy the view condition.
+
+════════════════════════════════════════════════════════════════
